@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Light Mode: Vintage Royal Aesthetic - Beige Theme */
+    --vintage-white: #f5f0e8; /* Light warm beige - main background */
+    --vintage-ivory: #faf7f2; /* Very light cream beige - lighter surface */
+    --sage-green: #87a96b;
+    --sage-light: #a8c088;
+    --sage-dark: #6b8550;
+    --charcoal: #2c2c2c;
+    --bronze: #cd7f32;
+  }
+  
+  .dark {
+    /* Dark Mode: Black & Gold Luxury */
+    --matte-black: #000000;
+    --deep-charcoal: #0a0a0a;
+    --rich-gold: #d4af37;
+    --champagne-gold: #f7e7ce;
+    --warm-white: #faf8f6;
+  }
+  
+  /* Typography System */
+  body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+  }
+  
+  .font-headline {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar - Light Mode (Sage Green) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(135, 169, 107, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(135, 169, 107, 0.5);
+}
+
+/* Dark Mode scrollbar (Gold) */
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.3);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
+
+/* Editorial spacing and typography */
+.editorial-text {
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Price styling - Always Playfair Display */
+.price {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+/* Premium animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
